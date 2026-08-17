@@ -1,0 +1,16 @@
+# WorkBuddy AI session data (not for version control)
+.workbuddy-ai/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
